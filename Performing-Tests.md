@@ -19,7 +19,7 @@ Change parameters in the case file in the `test/load/cases/` directory.
 Case name | Description
 ----------|----------------
 `static` | Default case, perform steady load of `INSERT` and `UPDATE` operations
-`spikes` | Perform spiking loads operations
+`spikes` | Perform spiking load operations
 `baseline` | No operation, control case
 `common.getClient` | Obtain and release client from connection pool
 `common.tableTriggers` | Create and drop triggers/functions on a table
