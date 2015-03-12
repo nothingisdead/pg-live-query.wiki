@@ -28,4 +28,4 @@ Case name | Description
 `common.performQuery.scoresLoadDiff` | Perform query to get difference on `static` case
 `common.getResultSetDiff` | Get difference of current result set from last known
 `common.applyDiff.20` | Apply random differences to a small result set (20 rows)
-`common.applyDiff.800` | Apply random differences to a large result set (800 rows)
+`common.applyDiff.800` | Apply random differences to a larger result set (800 rows)
