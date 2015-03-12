@@ -14,6 +14,8 @@ The default case performs a general end-to-end test on the entire package.
 
 Other cases are available: (Use the `--case=<case name>` command line option)
 
+Change parameters in the case file in the `test/load/cases/` directory.
+
 Case name | Description
 ----------|----------------
 `static` | Default case, perform steady load of `INSERT` and `UPDATE` operations
