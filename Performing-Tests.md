@@ -16,12 +16,17 @@ Other cases are available: (Use the `--case=<case name>` command line option)
 
 Change parameters in the case file in the `test/load/cases/` directory.
 
+> Unless otherwise noted, load tests which use `LiveSQL.select()` operate with automatic triggers. (i.e. no manual triggers specified)
+
 Case name | Description
 ----------|----------------
 `static` | Default case, perform steady load of `INSERT` and `UPDATE` operations
+`static.manual` | Same as `static` except with manually specified triggers
 `spikes` | Perform spiking load operations
+`spikes.manual` | Same as `static` except with manually specified triggers
 `baseline` | No operation, control case
 `common.getClient` | Obtain and release client from connection pool
+`common.getQueryDetails` | Obtain details of query that matches `static` case
 `common.tableTriggers` | Create and drop triggers/functions on a table
 `common.performQuery` | Obtain client, perform simple query (1+1) then release client
 `common.performQuery.scoresLoad` | Perform query that matches the `static` case
